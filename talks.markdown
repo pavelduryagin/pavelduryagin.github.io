@@ -4,6 +4,9 @@ title: Talks and conference presentations
 permalink: /talks/
 ---
 <h3>2026</h3>
+Talk (with Natalia Zevakhina) at the XI Incontro di Linguistica Slava. Title: “Влияние семантико-прагматических и социолингвистических факторов на выбор интонационного оформления восклицательных высказываний в русском языке”. Turin, University of Turin, 11/09/2026.
+<br>
+<br>
 Talk (with Anna Menukhova and Irene Gassino) at the international conference "Hanyang International Symposium on Phonetics and Cognitive Sciences of Language 2026". Title: <i>“The trouble with the clusters”: Child heritage speakers’ perception of Russian consonant sequences with /j/</i>. Seoul, Hanyang University, 22/05/2026 [[poster]](/assets/pdf/hanyang-2026-poster.pdf)
 <br>
 <br>
